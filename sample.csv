@@ -1,0 +1,9 @@
+order_id,city,product,qty,price,discount
+1001,Bengaluru,Notebook,3,120,5%
+1002,Mysuru,Pen,10,15,0%
+1003,Bengaluru,Backpack,1,"1,450",10%
+1004,Pune,Notebook,2,120,
+1005,Chennai,Water Bottle,4,299,5%
+1006,Bengaluru,Pen,25,15,0%
+1007,Pune,Desk Lamp,1,899,15%
+1008,Mysuru,Notebook,5,120,NA
